@@ -1,3 +1,5 @@
+![ETW-Item2Vec: Event- and Time-Weighted Item Embeddings for Lightweight Session-Based Recommendation](assets/etw-item2vec-banner.png)
+
 # ETW-Item2Vec: Event- and Time-Weighted Item Embeddings for Lightweight Session-Based E-Commerce Recommendation
 
 Official reproducible code repository for **"Event- and Time-Weighted Item Embeddings for Lightweight Session-Based E-Commerce Recommendation"**.
